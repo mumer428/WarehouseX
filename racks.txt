@@ -1,0 +1,20 @@
+# racks.txt  ->  RackID,LocationID
+# Several racks may share one RACK location (RK03 and RK04 share L03).
+# Coordinate these IDs with Member 2 (inventory.txt uses them).
+RK01,L02
+RK02,L03
+RK03,L03
+RK04,L04
+RK05,L05
+RK06,L06
+RK07,L08
+RK08,L09
+RK09,L12
+RK10,L14
+
+# ---- invalid lines ----
+RK11,L07
+RK01,L02
+R12,L02
+RK13,L99
+RK14

@@ -1,0 +1,11 @@
+# chargers.txt  ->  ID,LocationID,slots
+C01,L07,1
+C02,L11,2
+
+# ---- invalid lines ----
+C03,L02,2
+C04,L07,2
+C05,L11,20
+CU1,L11,1
+C06,L11,abc
+C07,L99,1

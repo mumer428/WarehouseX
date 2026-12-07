@@ -1,0 +1,5 @@
+{
+  "name": "WarehouseX",
+  "description": "Intelligent Warehouse Robot & Automated Order Fulfillment System — interactive web port of the WarehouseX C++17 data-structures & algorithms engine.",
+  "requestFramePermissions": []
+}

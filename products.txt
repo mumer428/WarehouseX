@@ -1,0 +1,11 @@
+P01,Cardboard Box,2.0,10
+P02,Coffee Cup,1.0,20
+P03,Desk Lamp,3.0,8
+P04,Keyboard,1.2,10
+P05,Monitor,7.5,5
+P06,Office Chair,12.0,5
+P07,USB Cable,0.3,30
+P08,Ballpoint Pen,0.1,50
+P09,Backpack,1.8,10
+P10,Toolbox,5.0,10
+P11,Rice Sack,20.0,2

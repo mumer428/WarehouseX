@@ -1,0 +1,25 @@
+# locations.txt  ->  ID,TYPE,Name
+# Valid types: RACK, PACKING, CHARGING
+L01,PACKING,Packing Station A
+L02,RACK,Rack Zone A
+L03,RACK,Rack Zone B
+L04,RACK,Rack Zone C
+L05,RACK,Rack Zone D
+L06,RACK,Rack Zone E
+L07,CHARGING,Charging Bay 1
+L08,RACK,Rack Zone F
+L09,RACK,Rack Zone G
+L10,PACKING,Packing Station B
+L11,CHARGING,Charging Bay 2
+L12,RACK,Rack Zone H
+L13,RACK,Rack Zone I
+L14,RACK,Rack Zone J
+L15,RACK,Rack Zone K
+L16,RACK,Isolated Rack Zone
+L17,PACKING,Isolated Packing Desk
+
+# ---- invalid lines (must be rejected with a reason) ----
+L99,WAREHOUSE,Unknown Type Zone
+L05,RACK,Duplicate Of L05
+X10,RACK,Wrong ID Prefix
+L18,RACK
